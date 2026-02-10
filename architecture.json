@@ -1,0 +1,160 @@
+{
+  "book_id": "indigenous_resurgence_lyric_poetry_exile_diaspora",
+  "title": "The River That Bends Back on Itself",
+  "tagline": "A fugitive returns to the land that remembers everything, carrying a stone and a story home.",
+  "target_words": 70000,
+  "actual_words": 68236,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Embodied Cartography vs. Colonial Maps",
+    "The Land as Archive and Witness",
+    "Return as Resurgence, Not Nostalgia",
+    "The Diasporic Voice Between Two Silences"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Unnamed River",
+      "words": 2843
+    },
+    {
+      "ch": 2,
+      "title": "The Forest Holds Its Breath",
+      "words": 2843
+    },
+    {
+      "ch": 3,
+      "title": "The Memory in the Moss",
+      "words": 2843
+    },
+    {
+      "ch": 4,
+      "title": "Ghost Trails",
+      "words": 2843
+    },
+    {
+      "ch": 5,
+      "title": "The Sound of a Stone",
+      "words": 2843
+    },
+    {
+      "ch": 6,
+      "title": "Kâ-mîyâstik",
+      "words": 2843
+    },
+    {
+      "ch": 7,
+      "title": "What the Raven Notes",
+      "words": 2843
+    },
+    {
+      "ch": 8,
+      "title": "The Grammar of Spruce",
+      "words": 2843
+    },
+    {
+      "ch": 9,
+      "title": "The City of Forgetting",
+      "words": 2843
+    },
+    {
+      "ch": 10,
+      "title": "Echo of a Gunshot",
+      "words": 2843
+    },
+    {
+      "ch": 11,
+      "title": "The Old Travel Route",
+      "words": 2843
+    },
+    {
+      "ch": 12,
+      "title": "Bedrock Reasons",
+      "words": 2843
+    },
+    {
+      "ch": 13,
+      "title": "The Point of Origin (ohci)",
+      "words": 2843
+    },
+    {
+      "ch": 14,
+      "title": "Conversations with the Cedars",
+      "words": 2843
+    },
+    {
+      "ch": 15,
+      "title": "The North Wind's Anger",
+      "words": 2843
+    },
+    {
+      "ch": 16,
+      "title": "Maps Drawn on Napkins",
+      "words": 2843
+    },
+    {
+      "ch": 17,
+      "title": "The Taste of Caribou",
+      "words": 2843
+    },
+    {
+      "ch": 18,
+      "title": "A Paragraph in the Daily News",
+      "words": 2843
+    },
+    {
+      "ch": 19,
+      "title": "The Weight of Paperweights",
+      "words": 2843
+    },
+    {
+      "ch": 20,
+      "title": "Walking Your Own Walk",
+      "words": 2843
+    },
+    {
+      "ch": 21,
+      "title": "The Story with Teeth",
+      "words": 2843
+    },
+    {
+      "ch": 22,
+      "title": "Not a Ghost",
+      "words": 2843
+    },
+    {
+      "ch": 23,
+      "title": "Listening Into",
+      "words": 2843
+    },
+    {
+      "ch": 24,
+      "title": "The First Breath",
+      "words": 2843
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a poem from the perspective of the river *sîpîy*, describing all the crossings it has witnessed—ancient, colonial, and Charlie's.",
+      "Compose the 'note left for Mrs. Ellis' that Charlie mentions, balancing defiance, resignation, and a quiet assertion of his own sovereignty.",
+      "Create a field guide entry for a plant or animal Charlie encounters, written in the 'conversational' style of his uncle's teachings, where behavior is dialogue.",
+      "Write a monologue from the perspective of the granite stone, from its formation on the ridge to its time as a paperweight in the city, to its journey home in Charlie's pack."
+    ],
+    "technical": [
+      "Build an interactive 'Sonic Map' where users can click on locations from Charlie's journey (the river, the cedar stand, the twin lakes) to hear layered audio: the environmental sounds, Charlie's internal monologue, and historical echoes of the land.",
+      "Develop a text generator that mimics the novel's lyrical, sensory prose style, trained on descriptions of landscape and memory, allowing users to generate their own 'passages' of return to a place."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Leslie Marmon Silko (Ceremony)",
+      "Robin Wall Kimmerer (Braiding Sweetgrass)",
+      "Mahmoud Darwish (Memory for Forgetfulness)",
+      "Ocean Vuong (On Earth We're Briefly Gorgeous)"
+    ]
+  },
+  "cover_prompt": "A solitary figure, their back to the viewer, stands at the confluence of a river that impossibly loops back upon itself in the foreground, cradling a luminous river stone, while the landscape behind them subtly shifts to reveal spectral, overlapping imprints of ancient trails and colonial gridlines etched into the earth and sky, in the atmospheric style of Kent Monkman's mythic landscapes and the textured, haunting palettes of Caspar David Friedrich, book cover framing, centered and slightly low-angle composition looking up at the figure against the vast, layered land, dramatic and ethereal, chiaroscuro lighting with a sliver of dawn breaking through a stormy sky, casting long, resilient shadows and illuminating the stone in their hands, color palette of deep river blues, charcoal grays, burnt umber, and flashes of resilient gold and moss green, masterpiece, best quality, ultra detailed, intricate details of woven clothing, water reflection, and geological strata in the stone, professional composition, sharp focus, 8k resolution, flux dev."
+}
